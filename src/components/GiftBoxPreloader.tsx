@@ -274,13 +274,13 @@ export const GiftBoxPreloader: React.FC = () => {
       timersRef.current.push(window.setTimeout(() => setPhase('reveal'), 900));
       timersRef.current.push(window.setTimeout(() => setPhase('done'), 1300));
     } else {
-      // Exact 2.8s festive opening sequence:
-      // 0.0s – 1.4s: Bounce & wiggle
-      // 1.4s – 2.2s: Lids pop open, stardust bursts, greeting rises
-      // 2.2s – 2.8s: Crimson curtain smoothly fades open to reveal website
-      timersRef.current.push(window.setTimeout(() => setPhase('open'), 1400));
-      timersRef.current.push(window.setTimeout(() => setPhase('reveal'), 2200));
-      timersRef.current.push(window.setTimeout(() => setPhase('done'), 2800));
+      // Exact 2.5s festive opening sequence:
+      // 0.0s – 1.2s: Bounce & wiggle
+      // 1.2s – 2.0s: Lids pop open, stardust bursts, greeting rises
+      // 2.0s – 2.5s: Crimson curtain smoothly fades open to reveal website
+      timersRef.current.push(window.setTimeout(() => setPhase('open'), 1200));
+      timersRef.current.push(window.setTimeout(() => setPhase('reveal'), 2000));
+      timersRef.current.push(window.setTimeout(() => setPhase('done'), 2500));
     }
 
     return () => {

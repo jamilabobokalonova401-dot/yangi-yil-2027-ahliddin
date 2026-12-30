@@ -9,7 +9,6 @@ import {
   Crown,
   Award,
 } from 'lucide-react';
-import { PRICING_TIERS } from '../data/eventData';
 import { Translations } from '../data/translations';
 
 interface TicketModalProps {
@@ -478,7 +477,7 @@ export const TicketModal: React.FC<TicketModalProps> = ({
 
   if (!isOpen) return null;
 
-  const baseTier = PRICING_TIERS.find((x) => x.id === tierId) || PRICING_TIERS[1];
+  const baseTier = localizedTiers.find((x) => x.id === tierId) || localizedTiers[1];
   const locTier = localizedTiers.find((x) => x.id === tierId) || localizedTiers[1];
   const total = baseTier.price * quantity;
 

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Heart, Sparkles, Trash2, Send } from 'lucide-react';
+import { Heart, Trash2, Send } from 'lucide-react';
 import { Translations } from '../data/translations';
 
 interface WishRecord {
@@ -14,7 +14,6 @@ interface WishRecord {
 
 interface WishesWallProps {
   t: Translations['wishes'];
-  onOpenBonus: () => void;
   onToast: (msg: string) => void;
   onFireworks: () => void;
 }
@@ -37,7 +36,6 @@ function isValidWish(value: unknown): value is WishRecord {
 
 export const WishesWall: React.FC<WishesWallProps> = ({
   t,
-  onOpenBonus,
   onToast,
   onFireworks,
 }) => {
@@ -124,14 +122,6 @@ export const WishesWall: React.FC<WishesWallProps> = ({
             </h2>
             <p className="text-sm text-[#64707d] mt-1.5">{t.subtitle}</p>
           </div>
-          <button
-            type="button"
-            onClick={onOpenBonus}
-            className="inline-flex items-center justify-center gap-2 rounded-full bg-[#183336] hover:bg-[#f24c4c] text-white font-bold text-xs tracking-wide px-6 py-3 shadow-md transition-colors whitespace-nowrap shrink-0"
-          >
-            <Sparkles className="w-4 h-4" aria-hidden="true" />
-            <span>{t.bonusBtn}</span>
-          </button>
         </div>
 
         {/* Inline Wish Form */}

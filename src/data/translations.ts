@@ -89,6 +89,7 @@ export interface Translations {
       id: string;
       name: string;
       subtitle: string;
+      price: number;
       priceLabel: string;
       note: string;
       features: string[];
@@ -294,6 +295,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
           id: 'bolalar',
           name: 'Bolalar',
           subtitle: '7–15 yosh uchun',
+          price: 50000,
           priceLabel: "50 000 so'm",
           note: '6 yoshgacha — Bepul',
           features: ['Qorbobo sovg‘asi', 'IT o‘yinlar va kvest', 'Shirinliklar dasturxoni'],
@@ -302,6 +304,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
           id: 'kattalar',
           name: 'Kattalar',
           subtitle: '16 yoshdan yuqori',
+          price: 120000,
           priceLabel: "120 000 so'm",
           note: 'Eng ommabop tanlov',
           features: ['Katta salyut shousi', 'Bayram dasturxoni', 'IT viktorina & yutuqlar'],
@@ -310,6 +313,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
           id: 'oilaviy',
           name: 'Oilaviy VIP',
           subtitle: '4 kishilik to‘liq paket',
+          price: 250000,
           priceLabel: "250 000 so'm",
           note: 'Oldingi qator stoli',
           features: ['4 kishilik VIP joy', '24 yutuq lotereya chiptasi', 'Professional fotosessiya'],
@@ -550,6 +554,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
           id: 'bolalar',
           name: 'Дети',
           subtitle: '7–15 лет',
+          price: 50000,
           priceLabel: "50 000 so'm",
           note: 'До 6 лет — Бесплатно',
           features: ['Подарок от Qorbobo', 'IT-игры и квест', 'Сладкий стол'],
@@ -558,6 +563,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
           id: 'kattalar',
           name: 'Взрослые',
           subtitle: '16 лет и старше',
+          price: 120000,
           priceLabel: "120 000 so'm",
           note: 'Самый популярный выбор',
           features: ['Грандиозный салют', 'Праздничный стол', 'IT-викторина и призы'],
@@ -566,6 +572,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
           id: 'oilaviy',
           name: 'Семейный VIP',
           subtitle: 'Полный пакет на 4 гостей',
+          price: 250000,
           priceLabel: "250 000 so'm",
           note: 'Стол в первом ряду',
           features: ['VIP-стол на 4', 'Билет в розыгрыш 24 призов', 'Профессиональная фотосессия'],
@@ -806,6 +813,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
           id: 'bolalar',
           name: 'Kids',
           subtitle: 'Ages 7–15',
+          price: 50000,
           priceLabel: "50 000 so'm",
           note: 'Under 6 — Free',
           features: ['Santa gift box', 'IT games & quest', 'Sweet feast table'],
@@ -814,6 +822,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
           id: 'kattalar',
           name: 'Adults',
           subtitle: 'Ages 16+',
+          price: 120000,
           priceLabel: "120 000 so'm",
           note: 'Most popular choice',
           features: ['Grand fireworks show', 'Holiday feast table', 'IT quiz & prizes'],
@@ -822,6 +831,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
           id: 'oilaviy',
           name: 'Family VIP',
           subtitle: '4-guest full pass',
+          price: 250000,
           priceLabel: "250 000 so'm",
           note: 'Front row table',
           features: ['VIP table for 4', '24-prize raffle entry', 'Pro photo session'],

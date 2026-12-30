@@ -43,33 +43,6 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* Subtle snowflake pattern inside hero & red panels */
-.festive-dots {
-  background-image:
-    radial-gradient(rgba(255, 255, 255, 0.16) 1.5px, transparent 1.5px),
-    radial-gradient(rgba(255, 255, 255, 0.1) 2px, transparent 2px);
-  background-size: 46px 46px, 78px 78px;
-  background-position: 0 0, 23px 23px;
-}
-
-/* Hero gentle skewed panel curves matching screenshot */
-.hero-coral-shape {
-  transform: skewX(-12deg);
-  transform-origin: top left;
-}
-
-.hero-coral-inner {
-  transform: skewX(12deg);
-  transform-origin: top left;
-}
-
-@media (max-width: 1023px) {
-  .hero-coral-shape,
-  .hero-coral-inner {
-    transform: none;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
