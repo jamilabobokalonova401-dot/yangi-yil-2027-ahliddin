@@ -1,0 +1,8 @@
+{
+  "name": "Remix Yangi Yil 2027 • Bayram Portali",
+  "description": "Yangi Yil 2027 bayram tadbiri, jonli taymer, tadbir jadvali, chiptalar band qilish, qor va salyut shousi portali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
