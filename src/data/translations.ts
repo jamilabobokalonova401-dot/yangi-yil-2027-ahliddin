@@ -5,100 +5,39 @@ export interface Translations {
   brandName: string;
   nav: {
     home: string;
-    about: string;
-    schedule: string;
-    tickets: string;
-    reviews: string;
+    events: string;
+    archa: string;
+    wishes: string;
+    author: string;
     musicOn: string;
     musicOff: string;
-    fireworks: string;
     musicTitle: string;
-    quizBtn: string;
-    quizTitle: string;
   };
   hero: {
     eyebrow: string;
     title: string;
+    subtitle: string;
     celebrated: string;
     days: string;
     hours: string;
     minutes: string;
     seconds: string;
-    buyTicket: string;
-    details: string;
-    fireworksBtnLabel: string;
+    ctaTicket: string;
   };
-  about: {
-    title: string;
-    description: string;
-    button: string;
-    slides: { caption: string; alt: string }[];
-    info: {
-      locationValue: string;
-      locationLabel: string;
-      dateValue: string;
-      dateLabel: string;
-      guestsValue: string;
-      guestsLabel: string;
-      giftsValue: string;
-      giftsLabel: string;
-    };
-  };
-  schedule: {
-    title: string;
-    viewAll: string;
-    daysTitle: string;
-    daysHint: string;
-    days: {
-      id: string;
-      label: string;
-      shortDate: string;
-      subtitle: string;
-      items: {
-        id: string;
-        title: string;
-        description: string;
-        time: string;
-        location: string;
-      }[];
-    }[];
-  };
-  register: {
+  showcase: {
+    eyebrow: string;
     title: string;
     subtitle: string;
-    namePlaceholder: string;
-    contactPlaceholder: string;
-    submit: string;
-    errorToast: string;
-    successToast: string;
-  };
-  pricing: {
-    title: string;
-    quote: string;
-    bookNow: string;
-    tiers: {
-      id: string;
-      name: string;
-      subtitle: string;
-      priceLabel: string;
-      note: string;
-      features: string[];
+    cards: {
+      tag: string;
+      title: string;
+      desc: string;
+      meta: string;
     }[];
-  };
-  testimonials: {
-    title: string;
-    items: {
-      id: string;
-      name: string;
-      role: string;
-      quote: string;
-    }[];
-    galleryTitles: string[];
   };
   wishes: {
     title: string;
     subtitle: string;
-    bonusBtn: string;
     namePlaceholder: string;
     wishPlaceholder: string;
     submit: string;
@@ -145,59 +84,26 @@ export interface Translations {
     downloadedToast: string;
     createdToast: string;
   };
-  bonusModal: {
-    title: string;
-    subtitle: string;
-    chestTab: string;
-    quizTab: string;
-    chestPrompt: string;
-    chestLabel: string;
-    chestWonTitle: string;
-    chestCodeLabel: string;
-    chestAgain: string;
-    prizes: { title: string; desc: string; code: string }[];
-    quizProgress: string;
-    quizScore: string;
-    quizDoneTitle: string;
-    quizDoneSub: string;
-    quizRestart: string;
-    quizNext: string;
-    quizCorrect: string;
-    quizWrong: string;
-    questions: {
-      q: string;
-      options: string[];
-      correct: number;
+  pricing: {
+    tiers: {
+      id: string;
+      name: string;
+      subtitle: string;
+      priceLabel: string;
+      note: string;
+      features: string[];
     }[];
   };
-  infoModal: {
-    aboutTitle: string;
-    aboutSub: string;
-    aboutDesc: string;
-    fullScheduleTitle: string;
-    fullScheduleSub: string;
-    close: string;
-    buyTicket: string;
-  };
   footer: {
-    addressTitle: string;
-    addressText: string;
-    aboutTitle: string;
-    aboutText: string;
+    tagline: string;
+    linksTitle: string;
     contactTitle: string;
-    namePlaceholder: string;
-    emailPlaceholder: string;
-    messagePlaceholder: string;
-    submit: string;
-    errorToast: string;
-    successToast: string;
     copyright: string;
     creator: string;
   };
   toasts: {
     musicOn: string;
     musicOff: string;
-    fireworks: string;
   };
   author: {
     eyebrow: string;
@@ -264,248 +170,62 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     pageTitle: 'YANGI YIL 2027 • BAYRAM PORTALI',
     brandName: 'YANGI YIL',
     nav: {
-      home: 'Bosh sahifa',
-      about: 'Tadbir haqida',
-      schedule: 'Jadval',
-      tickets: 'Chiptalar',
-      reviews: 'Fikrlar',
+      home: 'Asosiy',
+      events: 'Maskanlar',
+      archa: 'Archa',
+      wishes: 'Tilaklar',
+      author: 'Muallif',
       musicOn: 'Musiqa: On',
       musicOff: 'Musiqa',
-      fireworks: 'Salyut',
       musicTitle: 'Jingle Bells bayram musiqasi',
-      quizBtn: '🎁 Sandiq',
-      quizTitle: '🎁 2027 Sehrli Sandiq & IT Viktorina',
     },
     hero: {
       eyebrow: '31-DEKABR 2026 • 1-YANVAR 2027',
-      title: 'Yangi Yil Kechasi',
+      title: 'Yangi Yil 2027 Muborak!',
+      subtitle:
+        'Dasturchilar, talabalar va oilalar uchun eng yorqin qishki bayram portali — jonli taymer, sehrli archa va unutilmas tadbirlar bilan.',
       celebrated: 'Yangi Yil 2027 Muborak!',
       days: 'Kun',
       hours: 'Soat',
       minutes: 'Daqiqa',
       seconds: 'Soniya',
-      buyTicket: 'CHIPTA OLISH',
-      details: 'BATAFSIL',
-      fireworksBtnLabel: 'Salyut shousini ishga tushirish',
+      ctaTicket: 'CHIPTA OLISH (PNG)',
     },
-    about: {
-      title: 'Tadbir Haqida',
-      description:
-        'Yangi Yil 2027 — Samarqand va Toshkentdagi dasturchilar, talabalar hamda oilalar uchun mo‘ljallangan yirik bayram kechasi. Sizni unutilmas IT viktorina, jonli musiqa, mazali dasturxon va yarim tungi salyut shousi kutmoqda.',
-      button: 'BATAFSIL',
-      slides: [
+    showcase: {
+      eyebrow: '2027 BAYRAM MASKONLARI',
+      title: '2027 Bayram Maskonlari & Kechalari',
+      subtitle:
+        'Qishning eng iliq to‘rt lahazasi — har birini sinchiklab ko‘rib chiqing va o‘zingizga yoqqanini tanlang.',
+      cards: [
         {
-          caption: 'Maxsus tayyorlangan Yangi Yil sovg‘alari',
-          alt: 'Bayram sovg‘alarini bezash va tayyorlash',
+          tag: '01 / 04',
+          title: 'Samarqand Registon Qishki Kechasi',
+          desc: 'Registon maydonida yorug‘liklar, jonli musiqa va yarim tungi ulkan salyut shousi bilan Yangi Yil 2027 ni kutib olish.',
+          meta: '31-Dekabr · 20:00 · Bepul kirish',
         },
         {
-          caption: 'Shinam va iliq bayram dasturxoni',
-          alt: 'Issiq choy va shirinliklar bilan bayram dasturxoni',
+          tag: '02 / 04',
+          title: 'Qorbobo Sehrli Ustaxonasi',
+          desc: 'Qo‘l mehnati bilan bayram qutilari, tabriknomalar va 24 ta maxsus sovg‘a tayyorlanadigan ijodiy ustaxona.',
+          meta: '1–31 Dekabr · 24 ta sovg‘a',
         },
         {
-          caption: 'Yarim tungi katta salyut shousi',
-          alt: 'Yangi yil kechasi oltin va qizil salyutlar',
-        },
-      ],
-      info: {
-        locationValue: 'Samarqand / Toshkent',
-        locationLabel: 'Manzil',
-        dateValue: '31-Dekabr, 20:00',
-        dateLabel: 'Sana va vaqt',
-        guestsValue: '100+ Dasturchilar',
-        guestsLabel: 'Mehmonlar',
-        giftsValue: '24 ta Maxsus Yutuq',
-        giftsLabel: 'Sovg‘alar',
-      },
-    },
-    schedule: {
-      title: 'Tadbir Jadvali',
-      viewAll: 'BARCHASI',
-      daysTitle: 'Tadbir kunlari',
-      daysHint: 'Dasturni ko‘rish uchun sanani tanlang.',
-      days: [
-        {
-          id: 'dec-29',
-          label: '29-Dekabr',
-          shortDate: '29-Dek, 2026',
-          subtitle: 'Ochilish va ijodiy ustaxonalar kuni',
-          items: [
-            {
-              id: '29-1',
-              title: 'Sovg‘a Bezash Ustaxonasi',
-              description:
-                'Dasturchilar va bolalar uchun qo‘l mehnati bilan bayram qutilari va tabriknomalar tayyorlash mashg‘uloti.',
-              time: '15:00 – 17:00',
-              location: 'Samarqand, IT Park zali',
-            },
-            {
-              id: '29-2',
-              title: 'Iliq Choy & Tanishuv Kechasi',
-              description:
-                'Yangi yil shirinliklari, dolchinli issiq choy va Junior IT Academy jamoasi bilan samimiy suhbatlar.',
-              time: '17:30 – 19:30',
-              location: 'Samarqand, Qishki terassa',
-            },
-            {
-              id: '29-3',
-              title: 'Qishki Fotosessiya & Chiroqlar',
-              description:
-                'Bengal chiroqlari va bayram bezaklari fonida oilaviy hamda do‘stlar bilan esdalik suratlarga tushish.',
-              time: '20:00 – 21:30',
-              location: 'Toshkent / Samarqand filiali',
-            },
-          ],
+          tag: '03 / 04',
+          title: 'Zomin Qorli Archazorlari',
+          desc: 'Qorli archazorlar orasida piyoda sayohat, issueq choy va eng chiroyli qishki manzaralar bilan 5 kunlik sarguzasht.',
+          meta: 'Qishki sayohat · 5 kun',
         },
         {
-          id: 'dec-30',
-          label: '30-Dekabr',
-          shortDate: '30-Dek, 2026',
-          subtitle: 'IT o‘yinlar, viktorina va sovrinlar',
-          items: [
-            {
-              id: '30-1',
-              title: 'Kod-Kvest & Jamoaviy O‘yin',
-              description:
-                'Yosh dasturchilar va qatnashchilar uchun qiziqarli mantiqiy topshiriqlar hamda tezkor jamoaviy bellashuv.',
-              time: '14:00 – 16:30',
-              location: 'Samarqand, Katta auditoriya',
-            },
-            {
-              id: '30-2',
-              title: 'Bayram Dasturxoni Tayyorgarligi',
-              description:
-                'Oila a’zolari uchun shirinliklar bezash tanlovi, jonli akustik musiqa va iliq muhit.',
-              time: '17:00 – 19:00',
-              location: 'Toshkent, Bayram foyesi',
-            },
-            {
-              id: '30-3',
-              title: 'Sovg‘a Almashish — Maxfiy Qorbobo',
-              description:
-                'Ro‘yxatdan o‘tgan 100+ ishtirokchi o‘rtasida kutilmagan bayram sovg‘alarini topshirish marosimi.',
-              time: '19:30 – 21:00',
-              location: 'Samarqand, Asosiy sahna',
-            },
-          ],
+          tag: '04 / 04',
+          title: 'Junior IT Academy — 2027 Kechasi',
+          desc: 'Yosh dasturchilarning katta bayram kechasi: IT viktorina, joriy loyihalar ko‘rgazmasi va maxsus yutuqlar.',
+          meta: '2027-yil · IT Bayram',
         },
-        {
-          id: 'dec-31',
-          label: '31-Dekabr',
-          shortDate: '31-Dek, 2026',
-          subtitle: 'Asosiy Yangi Yil 2027 tantanasi',
-          items: [
-            {
-              id: '31-1',
-              title: 'Bayram Dasturxoni',
-              description:
-                'Barcha mehmonlar uchun milliy va qishki shirinliklar, issiq ichimliklar hamda quvnoq musiqa oqshomi.',
-              time: '20:00 – 21:30',
-              location: 'Samarqand / Toshkent zali',
-            },
-            {
-              id: '31-2',
-              title: 'Qorbobo & Salyut Shou',
-              description:
-                'Qorbobo va Qorqiz tabriklari, yarim tungi orzular sanog‘i va osmonni yorituvchi katta salyut shousi.',
-              time: '21:30 – 00:30',
-              location: 'Markaziy bayram maydoni',
-            },
-            {
-              id: '31-3',
-              title: 'IT Viktorina & Sovg‘alar',
-              description:
-                '24 ta maxsus yutuq o‘ynaladigan interaktiv IT viktorina, diplomlar va g‘oliblar taqdirlanishi.',
-              time: '22:00 – 23:30',
-              location: 'Junior IT Academy sahnasi',
-            },
-          ],
-        },
-      ],
-    },
-    register: {
-      title: 'Hoziroq Ro‘yxatdan O‘ting',
-      subtitle: 'Yangi Yil 2027 bayramiga qo‘shilishga tayyormisiz?',
-      namePlaceholder: 'Ismingiz',
-      contactPlaceholder: 'Email yoki Telegram',
-      submit: 'YUBORISH',
-      errorToast: 'Iltimos, ismingiz va email yoki Telegram manzilingizni kiriting.',
-      successToast: 'Tabriklaymiz! Siz ro‘yxatdan muvaffaqiyatli o‘tdingiz.',
-    },
-    pricing: {
-      title: 'Bayram Chiptalari',
-      quote:
-        'Har bir chipta bayram dasturxoni, sovg‘alar o‘yini va yarim tungi salyut shousini o‘z ichiga oladi. O‘zingizga mos tarifni tanlang.',
-      bookNow: 'BAND QILISH',
-      tiers: [
-        {
-          id: 'bolalar',
-          name: 'Bolalar',
-          subtitle: '7–15 yosh uchun',
-          priceLabel: "50 000 so'm",
-          note: '6 yoshgacha — Bepul',
-          features: ['Qorbobo sovg‘asi', 'IT o‘yinlar va kvest', 'Shirinliklar dasturxoni'],
-        },
-        {
-          id: 'kattalar',
-          name: 'Kattalar',
-          subtitle: '16 yoshdan yuqori',
-          priceLabel: "120 000 so'm",
-          note: 'Eng ommabop tanlov',
-          features: ['Katta salyut shousi', 'Bayram dasturxoni', 'IT viktorina & yutuqlar'],
-        },
-        {
-          id: 'oilaviy',
-          name: 'Oilaviy VIP',
-          subtitle: '4 kishilik to‘liq paket',
-          priceLabel: "250 000 so'm",
-          note: 'Oldingi qator stoli',
-          features: ['4 kishilik VIP joy', '24 yutuq lotereya chiptasi', 'Professional fotosessiya'],
-        },
-      ],
-    },
-    testimonials: {
-      title: 'Mehmonlar Fikri',
-      items: [
-        {
-          id: 't1',
-          name: 'Madina Karimova',
-          role: 'Ona va frontend dasturchi · Samarqand',
-          quote:
-            'Bolalar va kattalar uchun eng chiroyli Yangi Yil tadbirini tashkil qilganingiz uchun rahmat! IT viktorina va Qorbobo sovg‘alari hammamizga unutilmas quvonch berdi.',
-        },
-        {
-          id: 't2',
-          name: 'Javohir Rustamov',
-          role: 'Junior IT Academy bitiruvchisi · Toshkent',
-          quote:
-            'Salyut shousi va jonli musiqa ostida 100 dan ortiq dasturchilar bilan birga yangi yilni kutib olish juda ajoyib o‘tdi. Har yili albatta qatnashaman.',
-        },
-        {
-          id: 't3',
-          name: 'Nilufar Xoliqova',
-          role: 'UI/UX dizayner · Samarqand',
-          quote:
-            'Sovg‘a bezash ustaxonasi va issiq choy dasturxoni muhiti menga juda yoqdi. Hammasi yuqori did bilan, mehr va tartibda tayyorlangan ekan.',
-        },
-        {
-          id: 't4',
-          name: 'Sardorbek Alimov',
-          role: 'Python o‘qituvchisi · Buxoro',
-          quote:
-            'Oila a’zolarim bilan VIP chiptani oldik — joylarimiz sahnaga yaqin, salyutlar esa shundoqqina ko‘rinib turdi. Tashkilotchilarga katta rahmat!',
-        },
-      ],
-      galleryTitles: [
-        'Qo‘lda bezalgan sovg‘alar',
-        'Yarim tungi salyut shousi',
-        'Qishki quvonch lahzalari',
-        'Bayram dasturxoni',
       ],
     },
     wishes: {
       title: 'Yangi Yil Tilaklar Devori',
       subtitle: '2027-yil uchun eng samimiy tilaklaringizni qoldiring — ular shu yerda saqlanadi.',
-      bonusBtn: 'Sovg‘a Sandig‘i / Viktorina',
       namePlaceholder: 'Ismingiz',
       wishPlaceholder: 'Yangi yil tilagingizni yozing...',
       submit: 'TILAK QOLDIRISH',
@@ -568,103 +288,45 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
       downloadedToast: 'Oltin VIP 2027 chipta VIP_Chipta_2027.png sifatida yuklab olindi!',
       createdToast: 'Oltin VIP 2027 chipta yaratildi!',
     },
-    bonusModal: {
-      title: 'Sovg‘a Sandig‘i & IT Viktorina',
-      subtitle: 'Omadingizni sinab ko‘ring va bilimingizni tekshiring',
-      chestTab: 'Sovg‘a Sandig‘i',
-      quizTab: 'IT Viktorina',
-      chestPrompt: 'Uchta sehrli bayram sandig‘idan birini tanlang!',
-      chestLabel: 'Sandiq',
-      chestWonTitle: 'Tabriklaymiz, siz yutdingiz!',
-      chestCodeLabel: 'Promokod:',
-      chestAgain: 'Qaytadan sinash',
-      prizes: [
+    pricing: {
+      tiers: [
         {
-          title: '50% VIP Chegirma!',
-          desc: 'Oilaviy VIP chipta uchun maxsus bayram chegirmasi.',
-          code: 'YY27-VIP50',
+          id: 'bolalar',
+          name: 'Bolalar',
+          subtitle: '7–15 yosh uchun',
+          priceLabel: "50 000 so'm",
+          note: '6 yoshgacha — Bepul',
+          features: ['Qorbobo sovg‘asi', 'IT o‘yinlar va kvest', 'Shirinliklar dasturxoni'],
         },
         {
-          title: 'Qorbobo Maxsus Sovg‘asi',
-          desc: 'Tadbirda esdalik sovg‘alar to‘plami va stikerlar.',
-          code: 'YY27-GIFT',
+          id: 'kattalar',
+          name: 'Kattalar',
+          subtitle: '16 yoshdan yuqori',
+          priceLabel: "120 000 so'm",
+          note: 'Eng ommabop tanlov',
+          features: ['Katta salyut shousi', 'Bayram dasturxoni', 'IT viktorina & yutuqlar'],
         },
         {
-          title: 'Issiq Shokolad & Old Qator',
-          desc: 'Salyut shousini eng old qatordan tomosha qilish huquqi.',
-          code: 'YY27-GOLD',
-        },
-      ],
-      quizProgress: 'Savol',
-      quizScore: 'Natija',
-      quizDoneTitle: 'Viktorina yakunlandi!',
-      quizDoneSub: 'Siz Yangi Yil va IT bo‘yicha a’lo natija ko‘rsatdingiz. Promokod: QUIZ2027',
-      quizRestart: 'Qaytadan boshlash',
-      quizNext: 'Keyingi savol',
-      quizCorrect: 'To‘g‘ri javob!',
-      quizWrong: 'Afsus, noto‘g‘ri.',
-      questions: [
-        {
-          q: 'HTML qisqartmasi nimani anglatadi?',
-          options: [
-            'HyperText Markup Language',
-            'High Tech Machine Logic',
-            'Home Tool Multi Language',
-          ],
-          correct: 0,
-        },
-        {
-          q: 'Yangi Yil 2027 kechasidagi asosiy salyut soat nechada boshlanadi?',
-          options: ['18:00 da', '23:59 / 00:00 da', '08:00 da'],
-          correct: 1,
-        },
-        {
-          q: 'JavaScript’da ma’lumotni brauzer xotirasida doimiy saqlash uchun nima ishlatiladi?',
-          options: ['localStorage', 'console.log', 'Math.random'],
-          correct: 0,
-        },
-        {
-          q: 'Qaysi CSS xususiyati elementlarni yonma-yon (moslashuvchan) joylashtiradi?',
-          options: ['display: flex', 'font-weight', 'opacity'],
-          correct: 0,
-        },
-        {
-          q: 'Junior IT Academy’da Yangi Yil 2027 bayrami nechta kun davom etadi?',
-          options: ['1 kun', '3 kun (29–31 dekabr)', '10 kun'],
-          correct: 1,
+          id: 'oilaviy',
+          name: 'Oilaviy VIP',
+          subtitle: '4 kishilik to‘liq paket',
+          priceLabel: "250 000 so'm",
+          note: 'Oldingi qator stoli',
+          features: ['4 kishilik VIP joy', '24 yutuq lotereya chiptasi', 'Professional fotosessiya'],
         },
       ],
-    },
-    infoModal: {
-      aboutTitle: 'Yangi Yil 2027 Haqida Batafsil',
-      aboutSub: 'Junior IT Academy bayram kechasi',
-      aboutDesc:
-        'Yangi Yil 2027 — bu dasturchilar, o‘quvchilar va oila a’zolarini birlashtiruvchi eng yorqin qishki bayram portali. Uch kun davomida sizni sovg‘a bezash ustaxonalari, qiziqarli IT viktorinalar, jonli musiqa, mazali bayram dasturxoni va yarim tungi ulkan salyut shousi kutmoqda.',
-      fullScheduleTitle: 'To‘liq 3 Kunlik Tadbir Jadvali',
-      fullScheduleSub: '29, 30 va 31-Dekabr 2026 dasturi',
-      close: 'Yopish',
-      buyTicket: 'CHIPTA OLISH',
     },
     footer: {
-      addressTitle: 'Manzil',
-      addressText: 'Samarqand sh., Amir Temur ko‘chasi 14 (Toshkent filiali mavjud)',
-      aboutTitle: 'Tadbir haqida',
-      aboutText:
+      tagline:
         'Yangi Yil 2027 bayram portali — yosh dasturchilar, o‘quvchilar va oila a’zolarini iliq kayfiyat, sovg‘alar va salyutlar bilan birlashtiradi.',
-      contactTitle: 'Biz bilan bog‘laning',
-      namePlaceholder: 'Ismingiz',
-      emailPlaceholder: 'Email',
-      messagePlaceholder: 'Xabaringiz',
-      submit: 'YUBORISH',
-      errorToast: 'Iltimos, ism, to‘g‘ri email va xabaringizni to‘liq kiriting.',
-      successToast: 'Xabaringiz yuborildi! Tez orada siz bilan bog‘lanamiz.',
+      linksTitle: 'Bo‘limlar',
+      contactTitle: 'Bog‘lanish',
       copyright: '© 2026–2027 Yangi Yil 2027',
       creator: 'Yaratuvchi: Ahliddin • Junior IT Academy 2027',
     },
     toasts: {
       musicOn: 'Bayram musiqasi (Jingle Bells) yoqildi!',
       musicOff: 'Bayram musiqasi to‘xtatildi.',
-      fireworks: 'Bayram salyuti otildi! Yangi Yil 2027 muborak!',
     },
     author: {
       eyebrow: '2027 · YANGI YIL TABRIGI — MUALLIF HAQIDA',
@@ -765,247 +427,61 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     brandName: 'НОВЫЙ ГОД',
     nav: {
       home: 'Главная',
-      about: 'О событии',
-      schedule: 'Программа',
-      tickets: 'Билеты',
-      reviews: 'Отзывы',
+      events: 'Локации',
+      archa: 'Ёлка',
+      wishes: 'Пожелания',
+      author: 'Автор',
       musicOn: 'Музыка: Вкл',
       musicOff: 'Музыка',
-      fireworks: 'Салют',
       musicTitle: 'Новогодняя мелодия Jingle Bells',
-      quizBtn: '🎁 Сундук',
-      quizTitle: '🎁 Волшебный сундук 2027 и IT-Викторина',
     },
     hero: {
       eyebrow: '31 ДЕКАБРЯ 2026 • 1 ЯНВАРЯ 2027',
-      title: 'Новогодняя Ночь',
+      title: 'С Новым 2027 Годом!',
+      subtitle:
+        'Самый яркий зимний праздничный портал для разработчиков, студентов и семей — живой таймер, волшебная ёлка и незабываемые события.',
       celebrated: 'С Новым 2027 Годом!',
       days: 'Дней',
       hours: 'Часов',
       minutes: 'Минут',
       seconds: 'Секунд',
-      buyTicket: 'КУПИТЬ БИЛЕТ',
-      details: 'ПОДРОБНЕЕ',
-      fireworksBtnLabel: 'Запустить праздничный салют',
+      ctaTicket: 'ПОЛУЧИТЬ БИЛЕТ (PNG)',
     },
-    about: {
-      title: 'О Событии',
-      description:
-        'Новый Год 2027 — большой праздник для разработчиков, учеников и семей в Самарканде и Ташкенте. Вас ждут IT-викторина, живая музыка, уютное угощение и грандиозный полуночный салют.',
-      button: 'ПОДРОБНЕЕ',
-      slides: [
+    showcase: {
+      eyebrow: 'ЛОКАЦИИ ПРАЗДНИКА 2027',
+      title: 'Праздничные локации и вечера 2027',
+      subtitle:
+        'Четыре самых тёплых момента зимы — рассмотрите каждый подробно и выберите свой.',
+      cards: [
         {
-          caption: 'Специальные новогодние подарки',
-          alt: 'Упаковка праздничных подарков',
+          tag: '01 / 04',
+          title: 'Зимняя ночь на Регистане',
+          desc: 'Встреча Нового 2027 года на площади Регистан: огни, живая музыка и грандиозный полуночный салют.',
+          meta: '31 Декабря · 20:00 · Вход свободный',
         },
         {
-          caption: 'Уютный праздничный стол и тёплый чай',
-          alt: 'Праздничный стол с печеньем и чаем',
+          tag: '02 / 04',
+          title: 'Волшебная мастерская Qorbobo',
+          desc: 'Творческая мастерская, где вручную создаются праздничные коробки, открытки и 24 особенных подарка.',
+          meta: '1–31 Декабря · 24 подарка',
         },
         {
-          caption: 'Большой полуночный салют',
-          alt: 'Золотой и красный новогодний салют',
-        },
-      ],
-      info: {
-        locationValue: 'Самарканд / Ташкент',
-        locationLabel: 'Локация',
-        dateValue: '31 Декабря, 20:00',
-        dateLabel: 'Дата и время',
-        guestsValue: '100+ Разработчиков',
-        guestsLabel: 'Гости',
-        giftsValue: '24 Особых Приза',
-        giftsLabel: 'Подарки',
-      },
-    },
-    schedule: {
-      title: 'Программа События',
-      viewAll: 'ВСЕ ДНИ',
-      daysTitle: 'Дни праздника',
-      daysHint: 'Выберите дату, чтобы увидеть программу.',
-      days: [
-        {
-          id: 'dec-29',
-          label: '29 Декабря',
-          shortDate: '29 Дек, 2026',
-          subtitle: 'Открытие и творческие мастер-классы',
-          items: [
-            {
-              id: '29-1',
-              title: 'Мастер-класс по упаковке подарков',
-              description:
-                'Создание праздничных коробок и открыток своими руками для детей и IT-сообщества.',
-              time: '15:00 – 17:00',
-              location: 'Самарканд, зал IT Park',
-            },
-            {
-              id: '29-2',
-              title: 'Тёплый чай и вечер знакомств',
-              description:
-                'Имбирное печенье, пряный чай и дружеское общение с командой Junior IT Academy.',
-              time: '17:30 – 19:30',
-              location: 'Самарканд, Зимняя терраса',
-            },
-            {
-              id: '29-3',
-              title: 'Зимняя фотосессия и огоньки',
-              description:
-                'Памятные семейные снимки с бенгальскими огнями среди праздничного декора.',
-              time: '20:00 – 21:30',
-              location: 'Ташкент / Самарканд',
-            },
-          ],
+          tag: '03 / 04',
+          title: 'Снежные ельники Замина',
+          desc: 'Пятидневное приключение среди заснеженных ельников: пешие прогулки, горячий чай и лучшие зимние пейзажи.',
+          meta: 'Зимнее путешествие · 5 дней',
         },
         {
-          id: 'dec-30',
-          label: '30 Декабря',
-          shortDate: '30 Дек, 2026',
-          subtitle: 'IT-игры, квесты и подарки',
-          items: [
-            {
-              id: '30-1',
-              title: 'Код-Квест и командные игры',
-              description:
-                'Логические задачи и весёлые командные состязания для юных программистов.',
-              time: '14:00 – 16:30',
-              location: 'Самарканд, Большой зал',
-            },
-            {
-              id: '30-2',
-              title: 'Украшение праздничного стола',
-              description:
-                'Семейный конкурс по декору сладостей, живая акустика и тёплая атмосфера.',
-              time: '17:00 – 19:00',
-              location: 'Ташкент, Праздничное фойе',
-            },
-            {
-              id: '30-3',
-              title: 'Обмен подарками — Тайный Санта',
-              description:
-                'Вручение неожиданных подарков среди 100+ зарегистрированных участников.',
-              time: '19:30 – 21:00',
-              location: 'Самарканд, Главная сцена',
-            },
-          ],
+          tag: '04 / 04',
+          title: 'Junior IT Academy — Вечер 2027',
+          desc: 'Большой праздничный вечер юных разработчиков: IT-викторина, выставка проектов и особые награды.',
+          meta: 'Год 2027 · IT-праздник',
         },
-        {
-          id: 'dec-31',
-          label: '31 Декабря',
-          shortDate: '31 Дек, 2026',
-          subtitle: 'Главное торжество Нового Года 2027',
-          items: [
-            {
-              id: '31-1',
-              title: 'Праздничный стол',
-              description:
-                'Угощения, зимние сладости, горячие напитки и праздничная музыка для всех гостей.',
-              time: '20:00 – 21:30',
-              location: 'Самарканд / Ташкент',
-            },
-            {
-              id: '31-2',
-              title: 'Дед Мороз и Салют-шоу',
-              description:
-                'Поздравления от Деда Мороза, обратный отсчёт желаний и большой полуночный салют.',
-              time: '21:30 – 00:30',
-              location: 'Центральная площадь',
-            },
-            {
-              id: '31-3',
-              title: 'IT-Викторина и Призы',
-              description:
-                'Интерактивная IT-викторина с 24 особыми подарками, дипломами и награждением.',
-              time: '22:00 – 23:30',
-              location: 'Сцена Junior IT Academy',
-            },
-          ],
-        },
-      ],
-    },
-    register: {
-      title: 'Зарегистрируйтесь Сейчас',
-      subtitle: 'Готовы присоединиться к празднику Новый Год 2027?',
-      namePlaceholder: 'Ваше имя',
-      contactPlaceholder: 'Email или Telegram',
-      submit: 'ОТПРАВИТЬ',
-      errorToast: 'Пожалуйста, введите имя и email или Telegram.',
-      successToast: 'Поздравляем! Вы успешно зарегистрированы.',
-    },
-    pricing: {
-      title: 'Билеты на Праздник',
-      quote:
-        'Каждый билет включает угощение, розыгрыш подарков и полуночный салют. Выберите подходящий тариф.',
-      bookNow: 'ЗАБРОНИРОВАТЬ',
-      tiers: [
-        {
-          id: 'bolalar',
-          name: 'Детский',
-          subtitle: 'Для детей 7–15 лет',
-          priceLabel: "50 000 so'm",
-          note: 'До 6 лет — Бесплатно',
-          features: ['Подарок от Деда Мороза', 'IT-игры и квест', 'Сладкий стол'],
-        },
-        {
-          id: 'kattalar',
-          name: 'Взрослый',
-          subtitle: 'От 16 лет и старше',
-          priceLabel: "120 000 so'm",
-          note: 'Самый популярный',
-          features: ['Большое салют-шоу', 'Праздничный стол', 'IT-викторина и призы'],
-        },
-        {
-          id: 'oilaviy',
-          name: 'Семейный VIP',
-          subtitle: 'Пакет на 4 человек',
-          priceLabel: "250 000 so'm",
-          note: 'Столик в первом ряду',
-          features: ['VIP-места на 4 гостей', 'Билет на 24 приза', 'Профессиональное фото'],
-        },
-      ],
-    },
-    testimonials: {
-      title: 'Отзывы Гостей',
-      items: [
-        {
-          id: 't1',
-          name: 'Мадина Каримова',
-          role: 'Мама и frontend-разработчик · Самарканд',
-          quote:
-            'Спасибо за прекрасный праздник для детей и взрослых! IT-викторина и подарки подарили всем незабываемые эмоции.',
-        },
-        {
-          id: 't2',
-          name: 'Джавохир Рустамов',
-          role: 'Выпускник Junior IT Academy · Ташкент',
-          quote:
-            'Встречать Новый Год под салют и музыку в компании 100+ разработчиков было потрясающе! Обязательно приду снова.',
-        },
-        {
-          id: 't3',
-          name: 'Нилуфар Холикова',
-          role: 'UI/UX дизайнер · Самарканд',
-          quote:
-            'Очень понравился мастер-класс по упаковке подарков и тёплый чай. Всё организовано с любовью и вкусом.',
-        },
-        {
-          id: 't4',
-          name: 'Сардорбек Алимов',
-          role: 'Преподаватель Python · Бухара',
-          quote:
-            'Взяли семейный VIP-билет — места у сцены, салют прямо перед глазами. Огромное спасибо организаторам!',
-        },
-      ],
-      galleryTitles: [
-        'Подарки ручной работы',
-        'Полуночный салют',
-        'Зимние улыбки',
-        'Праздничный стол',
       ],
     },
     wishes: {
       title: 'Стена Новогодних Пожеланий',
       subtitle: 'Оставьте тёплые пожелания на 2027 год — они сохраняются прямо на странице.',
-      bonusBtn: 'Сундук Подарков / Викторина',
       namePlaceholder: 'Ваше имя',
       wishPlaceholder: 'Напишите пожелание на Новый Год...',
       submit: 'ОТПРАВИТЬ',
@@ -1068,103 +544,45 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
       downloadedToast: 'Золотой VIP-билет 2027 скачан как VIP_Chipta_2027.png!',
       createdToast: 'Золотой VIP-билет 2027 создан!',
     },
-    bonusModal: {
-      title: 'Сундук Подарков и IT-Викторина',
-      subtitle: 'Испытайте удачу и проверьте свои IT-знания',
-      chestTab: 'Сундук Подарков',
-      quizTab: 'IT-Викторина',
-      chestPrompt: 'Выберите один из трёх праздничных сундуков!',
-      chestLabel: 'Сундук',
-      chestWonTitle: 'Поздравляем, ваш приз!',
-      chestCodeLabel: 'Промокод:',
-      chestAgain: 'Попробовать снова',
-      prizes: [
+    pricing: {
+      tiers: [
         {
-          title: 'Скидка 50% на VIP!',
-          desc: 'Специальная праздничная скидка на Семейный VIP-билет.',
-          code: 'YY27-VIP50',
+          id: 'bolalar',
+          name: 'Дети',
+          subtitle: '7–15 лет',
+          priceLabel: "50 000 so'm",
+          note: 'До 6 лет — Бесплатно',
+          features: ['Подарок от Qorbobo', 'IT-игры и квест', 'Сладкий стол'],
         },
         {
-          title: 'Особый подарок Деда Мороза',
-          desc: 'Набор сувениров и стикеров прямо на празднике.',
-          code: 'YY27-GIFT',
+          id: 'kattalar',
+          name: 'Взрослые',
+          subtitle: '16 лет и старше',
+          priceLabel: "120 000 so'm",
+          note: 'Самый популярный выбор',
+          features: ['Грандиозный салют', 'Праздничный стол', 'IT-викторина и призы'],
         },
         {
-          title: 'Горячий шоколад и 1-й ряд',
-          desc: 'Просмотр салют-шоу с лучших мест первого ряда.',
-          code: 'YY27-GOLD',
-        },
-      ],
-      quizProgress: 'Вопрос',
-      quizScore: 'Счёт',
-      quizDoneTitle: 'Викторина завершена!',
-      quizDoneSub: 'Отличный результат! Ваш призовой промокод: QUIZ2027',
-      quizRestart: 'Начать заново',
-      quizNext: 'Следующий вопрос',
-      quizCorrect: 'Верно!',
-      quizWrong: 'К сожалению, неверно.',
-      questions: [
-        {
-          q: 'Как расшифровывается HTML?',
-          options: [
-            'HyperText Markup Language',
-            'High Tech Machine Logic',
-            'Home Tool Multi Language',
-          ],
-          correct: 0,
-        },
-        {
-          q: 'Во сколько начинается главный салют Нового Года 2027?',
-          options: ['В 18:00', 'В 23:59 / 00:00', 'В 08:00'],
-          correct: 1,
-        },
-        {
-          q: 'Что используется в JavaScript для постоянного хранения данных в браузере?',
-          options: ['localStorage', 'console.log', 'Math.random'],
-          correct: 0,
-        },
-        {
-          q: 'Какое CSS-свойство удобно выстраивает элементы в ряд?',
-          options: ['display: flex', 'font-weight', 'opacity'],
-          correct: 0,
-        },
-        {
-          q: 'Сколько дней длится праздник Новый Год 2027 в Junior IT Academy?',
-          options: ['1 день', '3 дня (29–31 декабря)', '10 дней'],
-          correct: 1,
+          id: 'oilaviy',
+          name: 'Семейный VIP',
+          subtitle: 'Полный пакет на 4 гостей',
+          priceLabel: "250 000 so'm",
+          note: 'Стол в первом ряду',
+          features: ['VIP-стол на 4', 'Билет в розыгрыш 24 призов', 'Профессиональная фотосессия'],
         },
       ],
-    },
-    infoModal: {
-      aboutTitle: 'Подробнее о Новом Годе 2027',
-      aboutSub: 'Праздничный вечер Junior IT Academy',
-      aboutDesc:
-        'Новый Год 2027 — яркий зимний портал, объединяющий разработчиков, учеников и семьи. Три дня мастер-классов, IT-викторин, живой музыки, угощений и полуночного салюта.',
-      fullScheduleTitle: 'Полное расписание на 3 дня',
-      fullScheduleSub: 'Программа 29, 30 и 31 декабря 2026',
-      close: 'Закрыть',
-      buyTicket: 'КУПИТЬ БИЛЕТ',
     },
     footer: {
-      addressTitle: 'Адрес',
-      addressText: 'г. Самарканд, ул. Амира Темура 14 (есть филиал в Ташкенте)',
-      aboutTitle: 'О событии',
-      aboutText:
+      tagline:
         'Портал Новый Год 2027 объединяет молодых программистов, учеников и семьи в атмосфере тепла, подарков и салютов.',
-      contactTitle: 'Связаться с нами',
-      namePlaceholder: 'Ваше имя',
-      emailPlaceholder: 'Email',
-      messagePlaceholder: 'Сообщение',
-      submit: 'ОТПРАВИТЬ',
-      errorToast: 'Пожалуйста, заполните имя, корректный email и сообщение.',
-      successToast: 'Сообщение отправлено! Мы скоро свяжемся с вами.',
+      linksTitle: 'Разделы',
+      contactTitle: 'Контакты',
       copyright: '© 2026–2027 Новый Год 2027',
       creator: 'Yaratuvchi: Ahliddin • Junior IT Academy 2027',
     },
     toasts: {
       musicOn: 'Музыка Jingle Bells включена!',
       musicOff: 'Праздничная музыка остановлена.',
-      fireworks: 'Салют запущен! С Новым 2027 Годом!',
     },
     author: {
       eyebrow: '2027 · НОВОГОДНЕЕ ПОЗДРАВЛЕНИЕ — ОБ АВТОРЕ',
@@ -1265,247 +683,61 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     brandName: 'NEW YEAR',
     nav: {
       home: 'Home',
-      about: 'About',
-      schedule: 'Schedule',
-      tickets: 'Tickets',
-      reviews: 'Reviews',
+      events: 'Venues',
+      archa: 'Tree',
+      wishes: 'Wishes',
+      author: 'Author',
       musicOn: 'Music: On',
       musicOff: 'Music',
-      fireworks: 'Fireworks',
       musicTitle: 'Play Jingle Bells melody',
-      quizBtn: '🎁 Quiz',
-      quizTitle: '🎁 2027 Magic Chest & IT Quiz',
     },
     hero: {
       eyebrow: 'DEC 31, 2026 • JAN 1, 2027',
-      title: 'New Year Eve',
+      title: 'Happy New Year 2027!',
+      subtitle:
+        'The brightest winter holiday portal for developers, students, and families — live countdown, a magical tree, and unforgettable events.',
       celebrated: 'Happy New Year 2027!',
       days: 'Days',
       hours: 'Hours',
       minutes: 'Minutes',
       seconds: 'Seconds',
-      buyTicket: 'GET TICKET',
-      details: 'LEARN MORE',
-      fireworksBtnLabel: 'Launch fireworks show',
+      ctaTicket: 'GET TICKET (PNG)',
     },
-    about: {
-      title: 'About Event',
-      description:
-        'New Year 2027 is a grand holiday celebration bringing together developers, students, and families across Samarkand and Tashkent for IT quizzes, live music, warm treats, and midnight fireworks.',
-      button: 'LEARN MORE',
-      slides: [
+    showcase: {
+      eyebrow: '2027 HOLIDAY VENUES',
+      title: '2027 Holiday Venues & Nights',
+      subtitle:
+        'Four of the warmest moments of winter — explore each one closely and pick your favorite.',
+      cards: [
         {
-          caption: 'Hand-crafted New Year gift boxes',
-          alt: 'Wrapping holiday gifts with twine and ribbon',
+          tag: '01 / 04',
+          title: 'Samarkand Registan Winter Night',
+          desc: 'Welcome New Year 2027 on Registan Square with dazzling lights, live music, and a grand midnight fireworks show.',
+          meta: 'Dec 31 · 20:00 · Free entry',
         },
         {
-          caption: 'Cozy holiday feast & spiced tea',
-          alt: 'Holiday cookies and warm tea table',
+          tag: '02 / 04',
+          title: 'Qorbobo’s Magical Workshop',
+          desc: 'A creative workshop where holiday boxes, greeting cards, and 24 special gifts are crafted entirely by hand.',
+          meta: 'Dec 1–31 · 24 gifts',
         },
         {
-          caption: 'Grand midnight fireworks show',
-          alt: 'Golden and coral New Year fireworks',
-        },
-      ],
-      info: {
-        locationValue: 'Samarkand / Tashkent',
-        locationLabel: 'Location',
-        dateValue: 'Dec 31, 20:00',
-        dateLabel: 'Date & Time',
-        guestsValue: '100+ Developers',
-        guestsLabel: 'Guests',
-        giftsValue: '24 Special Prizes',
-        giftsLabel: 'Gifts',
-      },
-    },
-    schedule: {
-      title: 'Event Schedule',
-      viewAll: 'VIEW ALL',
-      daysTitle: 'Event days',
-      daysHint: 'Pick a date to explore activities.',
-      days: [
-        {
-          id: 'dec-29',
-          label: 'Dec 29',
-          shortDate: 'Dec 29, 2026',
-          subtitle: 'Opening night & creative workshops',
-          items: [
-            {
-              id: '29-1',
-              title: 'Gift Wrapping Workshop',
-              description:
-                'Hands-on session crafting festive gift boxes and holiday cards for kids and developers.',
-              time: '15:00 – 17:00',
-              location: 'Samarkand, IT Park Hall',
-            },
-            {
-              id: '29-2',
-              title: 'Warm Tea & Welcome Evening',
-              description:
-                'Gingerbread cookies, cinnamon tea, and casual conversations with the Junior IT Academy team.',
-              time: '17:30 – 19:30',
-              location: 'Samarkand, Winter Terrace',
-            },
-            {
-              id: '29-3',
-              title: 'Winter Sparkler Photo Session',
-              description:
-                'Capture cozy portraits with friends and family surrounded by glowing holiday lights.',
-              time: '20:00 – 21:30',
-              location: 'Tashkent / Samarkand',
-            },
-          ],
+          tag: '03 / 04',
+          title: 'Zomin’s Snowy Pine Forests',
+          desc: 'A five-day adventure among snowy pine forests: guided walks, hot tea, and the most beautiful winter scenery.',
+          meta: 'Winter journey · 5 days',
         },
         {
-          id: 'dec-30',
-          label: 'Dec 30',
-          shortDate: 'Dec 30, 2026',
-          subtitle: 'IT games, code quest & prizes',
-          items: [
-            {
-              id: '30-1',
-              title: 'Code Quest & Team Challenge',
-              description:
-                'Fun logic puzzles and fast-paced team competitions for young programmers.',
-              time: '14:00 – 16:30',
-              location: 'Samarkand, Main Auditorium',
-            },
-            {
-              id: '30-2',
-              title: 'Holiday Feast Prep',
-              description:
-                'Family cookie decorating contest, live acoustic music, and cozy winter vibes.',
-              time: '17:00 – 19:00',
-              location: 'Tashkent, Celebration Foyer',
-            },
-            {
-              id: '30-3',
-              title: 'Secret Santa Gift Exchange',
-              description:
-                'Surprise gift swap among 100+ registered attendees on the main stage.',
-              time: '19:30 – 21:00',
-              location: 'Samarkand, Main Stage',
-            },
-          ],
+          tag: '04 / 04',
+          title: 'Junior IT Academy — Night 2027',
+          desc: 'The grand holiday night for young developers: an IT quiz, a live projects showcase, and special awards.',
+          meta: 'Year 2027 · IT Holiday',
         },
-        {
-          id: 'dec-31',
-          label: 'Dec 31',
-          shortDate: 'Dec 31, 2026',
-          subtitle: 'Grand New Year 2027 Gala',
-          items: [
-            {
-              id: '31-1',
-              title: 'Holiday Feast Table',
-              description:
-                'Seasonal sweets, warm beverages, and joyful music welcoming all guests.',
-              time: '20:00 – 21:30',
-              location: 'Samarkand / Tashkent Hall',
-            },
-            {
-              id: '31-2',
-              title: 'Santa & Fireworks Show',
-              description:
-                'Santa greetings, midnight countdown, and dazzling fireworks lighting up the sky.',
-              time: '21:30 – 00:30',
-              location: 'Central Celebration Plaza',
-            },
-            {
-              id: '31-3',
-              title: 'IT Quiz & Special Prizes',
-              description:
-                'Interactive trivia night featuring 24 special awards, diplomas, and celebration.',
-              time: '22:00 – 23:30',
-              location: 'Junior IT Academy Stage',
-            },
-          ],
-        },
-      ],
-    },
-    register: {
-      title: 'Register Now',
-      subtitle: 'Are you ready to join the New Year 2027 celebration?',
-      namePlaceholder: 'Your Name',
-      contactPlaceholder: 'Email or Telegram',
-      submit: 'SUBMIT',
-      errorToast: 'Please enter your name and email or Telegram.',
-      successToast: 'Congratulations! You are successfully registered.',
-    },
-    pricing: {
-      title: 'Event Pricing',
-      quote:
-        'Every ticket includes holiday treats, prize giveaways, and the midnight fireworks show. Pick the plan that fits you best.',
-      bookNow: 'BOOK NOW',
-      tiers: [
-        {
-          id: 'bolalar',
-          name: 'Kids',
-          subtitle: 'Ages 7–15',
-          priceLabel: "50 000 so'm",
-          note: 'Under 6 — Free',
-          features: ['Santa gift box', 'IT games & quest', 'Sweet feast table'],
-        },
-        {
-          id: 'kattalar',
-          name: 'Adults',
-          subtitle: 'Ages 16+',
-          priceLabel: "120 000 so'm",
-          note: 'Most popular choice',
-          features: ['Grand fireworks show', 'Holiday feast table', 'IT quiz & prizes'],
-        },
-        {
-          id: 'oilaviy',
-          name: 'Family VIP',
-          subtitle: '4-guest full pass',
-          priceLabel: "250 000 so'm",
-          note: 'Front row table',
-          features: ['VIP table for 4', '24-prize raffle entry', 'Pro photo session'],
-        },
-      ],
-    },
-    testimonials: {
-      title: 'What People Say',
-      items: [
-        {
-          id: 't1',
-          name: 'Madina Karimova',
-          role: 'Parent & frontend dev · Samarkand',
-          quote:
-            'Thank you for hosting such a joyful event for kids and adults! The IT quiz and Santa gifts brought unforgettable smiles.',
-        },
-        {
-          id: 't2',
-          name: 'Javohir Rustamov',
-          role: 'Junior IT Academy alum · Tashkent',
-          quote:
-            'Celebrating under fireworks and live music with 100+ developers was incredible. Definitely coming back next year!',
-        },
-        {
-          id: 't3',
-          name: 'Nilufar Xoliqova',
-          role: 'UI/UX designer · Samarkand',
-          quote:
-            'Loved the gift-wrapping workshop and warm spiced tea. Everything was crafted with care and great taste.',
-        },
-        {
-          id: 't4',
-          name: 'Sardorbek Alimov',
-          role: 'Python instructor · Bukhara',
-          quote:
-            'We booked the Family VIP pass — seats right by the stage and a clear view of the fireworks. Huge thanks to the team!',
-        },
-      ],
-      galleryTitles: [
-        'Hand-wrapped gifts',
-        'Midnight fireworks',
-        'Winter joy moments',
-        'Holiday feast table',
       ],
     },
     wishes: {
       title: 'New Year Wishes Wall',
       subtitle: 'Leave a warm wish for 2027 — saved right here in your browser.',
-      bonusBtn: 'Gift Chest / IT Quiz',
       namePlaceholder: 'Your name',
       wishPlaceholder: 'Write your New Year 2027 wish...',
       submit: 'POST WISH',
@@ -1568,103 +800,45 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
       downloadedToast: 'Golden VIP 2027 ticket downloaded as VIP_Chipta_2027.png!',
       createdToast: 'Golden VIP 2027 ticket generated!',
     },
-    bonusModal: {
-      title: 'Gift Chest & IT Quiz',
-      subtitle: 'Test your luck and challenge your IT knowledge',
-      chestTab: 'Gift Chest',
-      quizTab: 'IT Quiz',
-      chestPrompt: 'Pick one of the three magical holiday chests!',
-      chestLabel: 'Chest',
-      chestWonTitle: 'Congratulations, you won!',
-      chestCodeLabel: 'Promo code:',
-      chestAgain: 'Try again',
-      prizes: [
+    pricing: {
+      tiers: [
         {
-          title: '50% VIP Discount!',
-          desc: 'Special holiday discount for the Family VIP ticket.',
-          code: 'YY27-VIP50',
+          id: 'bolalar',
+          name: 'Kids',
+          subtitle: 'Ages 7–15',
+          priceLabel: "50 000 so'm",
+          note: 'Under 6 — Free',
+          features: ['Santa gift box', 'IT games & quest', 'Sweet feast table'],
         },
         {
-          title: 'Santa Special Gift',
-          desc: 'Holiday swag bundle and sticker pack at the event.',
-          code: 'YY27-GIFT',
+          id: 'kattalar',
+          name: 'Adults',
+          subtitle: 'Ages 16+',
+          priceLabel: "120 000 so'm",
+          note: 'Most popular choice',
+          features: ['Grand fireworks show', 'Holiday feast table', 'IT quiz & prizes'],
         },
         {
-          title: 'Hot Cocoa & Front Row',
-          desc: 'Priority front-row view for the midnight fireworks show.',
-          code: 'YY27-GOLD',
-        },
-      ],
-      quizProgress: 'Question',
-      quizScore: 'Score',
-      quizDoneTitle: 'Quiz complete!',
-      quizDoneSub: 'Awesome job! Here is your reward promo code: QUIZ2027',
-      quizRestart: 'Play again',
-      quizNext: 'Next question',
-      quizCorrect: 'Correct!',
-      quizWrong: 'Not quite right.',
-      questions: [
-        {
-          q: 'What does HTML stand for?',
-          options: [
-            'HyperText Markup Language',
-            'High Tech Machine Logic',
-            'Home Tool Multi Language',
-          ],
-          correct: 0,
-        },
-        {
-          q: 'When does the main New Year 2027 fireworks show start?',
-          options: ['At 18:00', 'At 23:59 / 00:00', 'At 08:00'],
-          correct: 1,
-        },
-        {
-          q: 'Which JavaScript API saves data persistently in the browser?',
-          options: ['localStorage', 'console.log', 'Math.random'],
-          correct: 0,
-        },
-        {
-          q: 'Which CSS property arranges items neatly in a flexible row?',
-          options: ['display: flex', 'font-weight', 'opacity'],
-          correct: 0,
-        },
-        {
-          q: 'How many days does the Junior IT Academy New Year 2027 event span?',
-          options: ['1 day', '3 days (Dec 29–31)', '10 days'],
-          correct: 1,
+          id: 'oilaviy',
+          name: 'Family VIP',
+          subtitle: '4-guest full pass',
+          priceLabel: "250 000 so'm",
+          note: 'Front row table',
+          features: ['VIP table for 4', '24-prize raffle entry', 'Pro photo session'],
         },
       ],
-    },
-    infoModal: {
-      aboutTitle: 'About New Year 2027',
-      aboutSub: 'Junior IT Academy Celebration',
-      aboutDesc:
-        'New Year 2027 unites developers, students, and families for three unforgettable days of gift-wrapping workshops, interactive IT quizzes, live music, warm treats, and midnight fireworks.',
-      fullScheduleTitle: 'Full 3-Day Schedule',
-      fullScheduleSub: 'Dec 29, 30 & 31, 2026 program',
-      close: 'Close',
-      buyTicket: 'GET TICKET',
     },
     footer: {
-      addressTitle: 'Address',
-      addressText: '14 Amir Temur St., Samarkand (Tashkent branch available)',
-      aboutTitle: 'About Event',
-      aboutText:
+      tagline:
         'New Year 2027 brings together young developers, students, and families with warmth, gifts, and fireworks.',
-      contactTitle: 'Get in Touch',
-      namePlaceholder: 'Your Name',
-      emailPlaceholder: 'Email',
-      messagePlaceholder: 'Message',
-      submit: 'SUBMIT',
-      errorToast: 'Please fill in your name, a valid email, and a message.',
-      successToast: 'Message sent! We will reach out soon.',
+      linksTitle: 'Sections',
+      contactTitle: 'Contact',
       copyright: '© 2026–2027 New Year 2027',
       creator: 'Yaratuvchi: Ahliddin • Junior IT Academy 2027',
     },
     toasts: {
       musicOn: 'Jingle Bells music is now playing!',
       musicOff: 'Holiday music stopped.',
-      fireworks: 'Fireworks launched! Happy New Year 2027!',
     },
     author: {
       eyebrow: '2027 · NEW YEAR GREETING — ABOUT THE AUTHOR',
